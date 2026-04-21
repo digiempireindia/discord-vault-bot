@@ -1,0 +1,23 @@
+{
+  "reminder_minutes": 30,
+  "game_reset_hour": 0,
+  "game_reset_minute": 0,
+  "schedule": [
+    { "player": "snowy",           "day": 1, "hour":  0, "minute":  1 },
+    { "player": "Destro1991",      "day": 1, "hour": 16, "minute":  0 },
+    { "player": "bubs",            "day": 2, "hour":  9, "minute":  0 },
+    { "player": "Dizzz693",        "day": 2, "hour": 12, "minute":  0 },
+    { "player": "Fant00010",       "day": 2, "hour": 20, "minute":  0 },
+    { "player": "Mac.30",          "day": 3, "hour":  9, "minute":  0 },
+    { "player": "MAGUSAR",         "day": 3, "hour": 12, "minute":  0 },
+    { "player": "Asyrx",           "day": 3, "hour": 20, "minute":  0 },
+    { "player": "Grovians",        "day": 4, "hour":  8, "minute":  0 },
+    { "player": "Hacker",          "day": 4, "hour": 12, "minute":  0 },
+    { "player": "Dark Nova",       "day": 4, "hour": 20, "minute":  0 },
+    { "player": "73w",             "day": 5, "hour":  9, "minute":  0 },
+    { "player": "Minou",           "day": 5, "hour": 15, "minute":  0 },
+    { "player": "ParvaCinefactus", "day": 5, "hour": 21, "minute":  0 },
+    { "player": "Badman",          "day": 0, "hour": 16, "minute":  0 },
+    { "player": "Holkan",          "day": 0, "hour": 23, "minute":  0 }
+  ]
+}
